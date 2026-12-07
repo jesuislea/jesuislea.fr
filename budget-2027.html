@@ -1,43 +1,54 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><title>Budget 2027 : ce que nous demandons · Je suis Léa</title>
+<html lang="fr"><head><meta charset="utf-8"><title>Budget 2027 : nos demandes · Je suis Léa</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
 <style>
-@page{size:A4;margin:12mm 15mm}
-.barre{display:flex;justify-content:space-between;align-items:center;font-family:Inter,sans-serif;font-size:10pt;margin:0 0 14pt}.barre a,.barre button{color:#ec4899;font-weight:600;text-decoration:none;background:none;border:1px solid #ec4899;border-radius:20px;padding:5px 12px;cursor:pointer;font:inherit}.page{max-width:720px;margin:0 auto;padding:18px 16px}@media print{.barre{display:none}.page{max-width:none;padding:0}}
-body{background:#fff;font-family:'Source Serif 4',Georgia,serif;color:#1d1a2e;font-size:10.1pt;line-height:1.4;margin:0}
-.kicker{font-family:Inter,sans-serif;font-weight:800;letter-spacing:.14em;font-size:8pt;color:#ec4899;text-transform:uppercase}
-h1{font-family:Inter,sans-serif;font-weight:800;font-size:23pt;line-height:1.1;margin:.25em 0 .2em;color:#1d1a2e}
-.date{font-family:Inter,sans-serif;font-size:8.5pt;color:#6b6780;margin-bottom:10pt}
-.chapo{font-size:11.5pt;border-left:3px solid #ec4899;padding:2pt 0 2pt 10pt;margin:0 0 12pt}
-h2{font-family:Inter,sans-serif;font-size:11pt;margin:13pt 0 4pt;color:#1d1a2e}
-.dem{display:grid;grid-template-columns:22pt 1fr;gap:0 8pt;margin:0 0 6pt;break-inside:avoid}
-.n{font-family:Inter,sans-serif;font-weight:800;font-size:15pt;color:#ec4899;line-height:1.1}
-.dem b{font-family:Inter,sans-serif;font-size:10.4pt}
-.dem p{margin:2pt 0 0}
-.box{background:#f4f1fb;border-radius:5pt;padding:6pt 10pt;margin:7pt 0;break-inside:avoid}
-.box b{font-family:Inter,sans-serif}
-.src{font-family:Inter,sans-serif;font-size:7.4pt;color:#6b6780;line-height:1.4;margin-top:12pt;border-top:1px solid #ddd8ea;padding-top:6pt}
+@page{size:A4;margin:11mm 15mm}
+.barre{display:flex;justify-content:space-between;align-items:center;font-family:Inter,sans-serif;font-size:10pt;margin:0 0 14pt}.barre a,.barre button{color:#9d174d;font-weight:600;text-decoration:none;background:none;border:1px solid #9d174d;border-radius:20px;padding:5px 12px;cursor:pointer;font:inherit}.page{max-width:720px;margin:0 auto;padding:18px 16px}@media print{.barre{display:none}.page{max-width:none;padding:0}}
+body{background:#fff;font-family:'Source Serif 4',Georgia,serif;color:#1f1d2b;font-size:9.5pt;line-height:1.36;margin:0}
+.entete{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #1f1d2b;padding-bottom:6pt;margin-bottom:10pt;font-family:Inter,sans-serif}
+.entete .org{font-weight:800;font-size:10pt;letter-spacing:.02em}
+.entete .ref{font-size:8pt;color:#5f5b70;text-align:right}
+h1{font-family:Inter,sans-serif;font-weight:800;font-size:19pt;line-height:1.15;margin:0 0 4pt}
+.sous{font-family:Inter,sans-serif;font-size:9.5pt;color:#5f5b70;margin:0 0 10pt}
+h2{font-family:Inter,sans-serif;font-size:9pt;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#9d174d;margin:9pt 0 4pt}
+.constat{margin:0 0 4pt}
+.chiffres{display:grid;grid-template-columns:repeat(3,1fr);gap:6pt;margin:6pt 0 2pt}
+.chiffres div{border:1px solid #ddd9e6;border-radius:4pt;padding:5pt 7pt;font-family:Inter,sans-serif;font-size:8pt;color:#5f5b70}
+.chiffres b{display:block;font-size:13pt;color:#1f1d2b}
+.dem{display:grid;grid-template-columns:18pt 1fr;gap:0 7pt;margin:0 0 6pt;break-inside:avoid}
+.n{font-family:Inter,sans-serif;font-weight:800;font-size:12pt;color:#9d174d;line-height:1.2}
+.dem b{font-family:Inter,sans-serif;font-size:9.8pt}
+.dem p{margin:1.5pt 0 0}
+.cout{font-family:Inter,sans-serif;font-size:8.3pt;color:#5f5b70;margin-top:1.5pt}
+.box{border-left:3px solid #9d174d;background:#f6f4f9;padding:5pt 9pt;margin:6pt 0;break-inside:avoid}
+.src{font-family:Inter,sans-serif;font-size:7.2pt;color:#5f5b70;line-height:1.4;margin-top:10pt;border-top:1px solid #ddd9e6;padding-top:5pt}
 .src p{margin:0 0 2pt}
-.pied{font-family:Inter,sans-serif;font-size:8pt;color:#6b6780;margin-top:8pt}
+.pied{font-family:Inter,sans-serif;font-size:7.8pt;color:#5f5b70;margin-top:6pt;display:flex;justify-content:space-between}
 </style></head><body><div class="page">
 <div class="barre"><a href="index.html">← jesuislea.fr</a><button onclick="window.print()">Télécharger en PDF</button></div>
-<div class="kicker">Je suis Léa · Budget de l'État 2027</div>
-<h1>Ce que nous demandons</h1>
-<div class="date">Décembre 2026</div>
-<p class="chapo">Environ 160&nbsp;000 vacataires assurent chaque année plus de 5 millions d'heures d'enseignement, soit environ un cinquième des cours à l'université. Ils et elles sont payé·es 43,50&nbsp;€ brut l'heure de TD, un taux censé couvrir aussi la préparation et les corrections, souvent des mois en retard. Nous ne demandons pas une faveur&nbsp;: nous demandons que le travail soit payé.</p>
-<h2>Dans le budget 2027</h2>
-<div class="dem"><div class="n">1</div><div><b>Doubler tout de suite l'heure de vacation.</b><p>Le taux n'a pas suivi l'inflation depuis des décennies. Le doubler coûterait environ 330&nbsp;millions d'euros par an, cotisations comprises&nbsp;: à peine 1&nbsp;% des 32&nbsp;milliards de la mission «&nbsp;Recherche et enseignement supérieur&nbsp;». Et fixer un plancher, indexé sur le SMIC, en dessous duquel aucune heure ne peut être payée.</p></div></div>
-<div class="dem"><div class="n">2</div><div><b>Payer chaque mois, et payer les retards.</b><p>Rendre effectif le paiement mensuel des vacations, et majorer automatiquement les sommes versées en retard. Payer tard doit coûter plus cher que payer à temps.</p></div></div>
-<div class="dem"><div class="n">3</div><div><b>Payer tout le travail exigé.</b><p>Les surveillances et les épreuves qui ne relèvent pas de son propre enseignement doivent être rémunérées en plus.</p></div></div>
-<div class="dem"><div class="n">4</div><div><b>À besoin permanent, emploi permanent.</b><p>Engager une trajectoire pluriannuelle pour transformer en postes de titulaires les heures de vacation qui couvrent des besoins permanents, et l'inscrire comme objectif dans les contrats passés entre l'État et chaque université.</p></div></div>
-<h2>Notre horizon</h2>
-<div class="dem"><div class="n">5</div><div><b>80&nbsp;€ net (environ 100&nbsp;€ brut) pour chaque heure réellement travaillée.</b><p>Préparation, corrections et surveillances comprises. Coût estimé&nbsp;: environ 1,9&nbsp;milliard d'euros de plus par an, moins d'un quart du crédit d'impôt recherche.</p></div></div>
-<div class="box"><b>L'argent existe.</b> Le crédit d'impôt recherche a coûté 7,86&nbsp;milliards d'euros en 2024, pour une efficacité jugée «&nbsp;contestable&nbsp;» par la commission des finances de l'Assemblée. Les aides à l'apprentissage ont coûté 16,5&nbsp;milliards d'euros en 2023, dont une grande partie au profit de l'enseignement supérieur privé. Payer celles et ceux qui enseignent est un choix politique, pas une impossibilité budgétaire.</div>
-<div class="box"><b>Au Parlement, le sujet avance.</b> Pour l'examen de la mission au Sénat, le 8 décembre 2026, cinq amendements ont été déposés pour revaloriser la rémunération des vacataires, par des sénatrices et sénateurs de gauche comme de droite, pour 48 à 290&nbsp;millions d'euros. C'est un premier pas. Il doit être confirmé, puis amplifié.</div>
-<div class="src">
-<p><b>Sources.</b> IGÉSR, rapport n°&nbsp;24-25-021A, avril 2025 (part des enseignements assurés par des vacataires, environ 5,26 millions d'heures)&nbsp;; Nos services publics, note sur les vacataires de l'enseignement supérieur&nbsp;; projet de loi de finances pour 2027, mission «&nbsp;Recherche et enseignement supérieur&nbsp;»&nbsp;; Sénat, liste des amendements sur cette mission (II-1660, II-2468, II-2469, II-2879, II-2908)&nbsp;; Assemblée nationale, commission des finances, rapport spécial sur le budget 2025 (crédit d'impôt recherche)&nbsp;; Cour des comptes, rapport sur l'apprentissage, février 2025.</p>
-<p><b>Méthode.</b> Doublement du taux&nbsp;: environ 5,26 millions d'heures, pour un coût employeur d'environ 62&nbsp;€ par heure de vacation. Horizon de 80&nbsp;€ net&nbsp;: estimation #JeSuisLéa (environ 5 millions d'heures de TD, 4,2 heures de travail par heure de TD selon le référentiel national d'équivalences horaires, environ 20&nbsp;% de cotisations salariales entre le brut et le net). Montants arrondis.</p>
+<div class="entete"><div class="org">#JeSuisLéa</div><div class="ref">Projet de loi de finances pour 2027<br>Mission « Recherche et enseignement supérieur » · Décembre 2026</div></div>
+<h1>Rémunération des vacataires de l'enseignement supérieur&nbsp;: nos demandes pour le budget 2027</h1>
+<p class="sous">Note de synthèse à l'attention des parlementaires et des pouvoirs publics</p>
+<h2>Constat</h2>
+<p class="constat">Les vacataires assurent environ un cinquième des enseignements dans l'enseignement supérieur public. Leur rémunération, fixée par un taux horaire unique, n'a pas suivi l'évolution des prix et des salaires depuis plusieurs décennies. Ce taux est censé couvrir la préparation, l'évaluation et le suivi des étudiant·es&nbsp;: une heure de cours n'est pas une heure de travail. Les paiements interviennent souvent plusieurs mois après le service fait.</p>
+<div class="chiffres">
+<div><b>≈ 160 000</b>vacataires d'enseignement</div>
+<div><b>≈ 5,3 millions</b>d'heures de cours par an</div>
+<div><b>43,50 € brut</b>l'heure de TD, préparation et corrections comprises</div>
 </div>
-<div class="pied">#JeSuisLéa · jesuislea.fr · contact@jesuislea.fr</div>
+<h2>Demandes pour le budget 2027</h2>
+<div class="dem"><div class="n">1</div><div><b>Doubler le taux horaire des vacations et relever son plancher.</b><p>Un doublement compenserait la perte de valeur accumulée depuis des décennies. Les heures complémentaires des enseignant·es titulaires, payées au même taux, devraient suivre la même évolution.</p><div class="cout">Coût estimé pour les vacations&nbsp;: environ 320 à 330 M€ par an en coût employeur, soit environ 1&nbsp;% des crédits de la mission.</div></div></div>
+<div class="dem"><div class="n">2</div><div><b>Garantir le paiement mensuel et sanctionner les retards.</b><p>Rendre effective la mensualisation des vacations et prévoir une majoration automatique des sommes versées en retard, afin qu'un paiement tardif coûte davantage à l'établissement qu'un paiement à temps.</p></div></div>
+<div class="dem"><div class="n">3</div><div><b>Rémunérer les tâches imposées hors de son propre enseignement.</b><p>Les surveillances et épreuves qui ne se rattachent pas à l'enseignement assuré par la personne doivent faire l'objet d'une rémunération distincte.</p></div></div>
+<div class="dem"><div class="n">4</div><div><b>Engager une trajectoire de transformation des heures en postes.</b><p>Réduire progressivement le volume d'heures de vacation qui couvrent des besoins permanents, et réaffecter les crédits correspondants à la création de postes de titulaires. Cet objectif doit figurer, avec un indicateur, dans les contrats d'objectifs entre l'État et chaque établissement.</p></div></div>
+<h2>Objectif de long terme</h2>
+<div class="dem"><div class="n">5</div><div><b>80&nbsp;€ net (environ 100&nbsp;€ brut) pour chaque heure réellement travaillée.</b><p>Notre revendication de fond&nbsp;: que la rémunération reconnaisse l'ensemble du travail qu'exige un enseignement, et non la seule présence devant les étudiant·es.</p></div></div>
+<div class="box"><b>Un choix budgétaire, non une impossibilité.</b> Le crédit d'impôt recherche représente 7,86&nbsp;Md€ en 2024, pour une efficacité jugée «&nbsp;contestable&nbsp;» par la commission des finances de l'Assemblée nationale&nbsp;; les aides publiques à l'apprentissage, 16,5&nbsp;Md€ en 2023. La précarité a en outre un coût rarement évalué&nbsp;: gestion administrative de milliers de contrats, renouvellement permanent des équipes pédagogiques, perte de compétences.</div>
+<div class="box"><b>Au Parlement.</b> Pour l'examen de la mission au Sénat le 8 décembre 2026, cinq amendements issus de plusieurs groupes politiques proposent de revaloriser la rémunération des vacataires, pour des montants de 48 à 290&nbsp;M€. Ils confirment que la question fait l'objet d'un consensus croissant.</div>
+<div class="src">
+<p><b>Sources.</b> IGÉSR, rapport n°&nbsp;24-25-021A, avril 2025 (part des enseignements et volume d'heures assurés par des vacataires)&nbsp;; Nos services publics, note sur les vacataires de l'enseignement supérieur&nbsp;; projet de loi de finances pour 2027, mission «&nbsp;Recherche et enseignement supérieur&nbsp;» (environ 32&nbsp;Md€)&nbsp;; Sénat, amendements II-1660, II-2468, II-2469, II-2879 et II-2908&nbsp;; Assemblée nationale, commission des finances, rapport spécial sur le projet de loi de finances pour 2025 (crédit d'impôt recherche)&nbsp;; Cour des comptes, rapport sur l'apprentissage, février 2025.</p>
+<p><b>Méthode.</b> Coût du doublement&nbsp;: environ 5,3 millions d'heures de vacation, pour un coût employeur d'environ 62&nbsp;€ par heure au taux actuel. Estimation #JeSuisLéa, montants arrondis.</p>
+</div>
+<div class="pied"><span>#JeSuisLéa · collectif des précaires de l'enseignement supérieur et de la recherche</span><span>jesuislea.fr · contact@jesuislea.fr</span></div>
 </div></body></html>
