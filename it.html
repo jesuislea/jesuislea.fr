@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<link rel="alternate" hreflang="fr" href="https://jesuislea.fr/">
+<link rel="alternate" hreflang="en" href="https://jesuislea.fr/en.html">
+<link rel="alternate" hreflang="de" href="https://jesuislea.fr/de.html">
+<link rel="alternate" hreflang="es" href="https://jesuislea.fr/es.html">
+<link rel="alternate" hreflang="it" href="https://jesuislea.fr/it.html">
+<link rel="alternate" hreflang="pt" href="https://jesuislea.fr/pt.html">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+<title>Sono Léa – Je suis Léa</title>
+<meta name="description" content="#JeSuisLéa: il movimento dei dottori di ricerca e del personale precario dell'università francese.">
+<style>
+
+  :root{
+    --nuit:#222a4d;          /* fond navy profond (bannière) */
+    --surface:#2e3868;       /* cartes */
+    --surface-2:#191f3d;     /* bandes profondes */
+    --clair:#e9ebf7;         /* texte principal */
+    --doux:#a2a9cf;          /* texte secondaire */
+    --rose:#ec4899;          /* accent magenta */
+    --aqua:#4fd6c1;          /* accent turquoise */
+    --trait:rgba(255,255,255,.12);
+    --sans:"Helvetica Neue",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    --degrade:linear-gradient(95deg,var(--rose),var(--aqua));
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--nuit);color:var(--clair);
+    font-family:"Georgia","Iowan Old Style",serif;
+    line-height:1.65;-webkit-font-smoothing:antialiased;
+  }
+  .admin{font-family:var(--sans);letter-spacing:.02em}
+  h1,h2,h3{font-family:var(--sans)}
+
+
+  /* ---- bandeau ---- */
+  .bandeau{
+    background:var(--surface-2);color:var(--doux);
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.06em;
+    padding:.55rem 1.5rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;
+    border-bottom:1px solid var(--trait);
+  }
+  .bandeau span{opacity:.9}
+
+  /* ---- hero / manifeste ---- */
+  .wrap{max-width:760px;margin:0 auto;padding:0 1.5rem}
+  .hero{padding:4.5rem 0 3.5rem}
+  .dossier-label{
+    font-family:var(--sans);font-size:.7rem;letter-spacing:.14em;color:var(--doux);
+    border-bottom:1px solid var(--trait);padding-bottom:.7rem;margin-bottom:2.2rem;
+    display:flex;justify-content:space-between;
+  }
+  h1{font-size:clamp(3rem,10vw,5.4rem);line-height:.98;font-weight:700;letter-spacing:-.02em;margin-bottom:1.8rem;color:var(--clair)}
+  h1 em{font-style:normal;color:var(--rose)}
+  .manifeste p{font-size:1.16rem;margin-bottom:1.35rem;max-width:62ch}
+  .manifeste .paie{color:var(--doux)}
+  .hanna{border-left:3px solid var(--aqua);padding-left:1.4rem;margin:2rem 0;color:var(--doux)}
+  .hanna .de{font-style:italic;color:var(--aqua)}
+  .punch{font-size:1.5rem;line-height:1.3;color:var(--rose);margin:2.2rem 0 1rem;max-width:24ch}
+  .signature{font-size:2rem;margin-top:1.5rem}
+  .signature .q{color:var(--doux)}
+
+  /* ---- boutons ---- */
+  .cta-zone{text-align:left;margin-top:2.4rem}
+  .btn{
+    display:inline-block;background:var(--degrade);color:var(--nuit);
+    font-family:var(--sans);font-size:.92rem;font-weight:700;letter-spacing:.03em;
+    text-decoration:none;padding:.95rem 1.8rem;border:none;border-radius:6px;cursor:pointer;
+    transition:filter .18s ease,transform .18s ease;
+  }
+  .btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
+  .btn:focus-visible{outline:3px solid var(--aqua);outline-offset:3px}
+
+  /* ---- compteur ---- */
+  .compteur{background:var(--surface-2);padding:3rem 0}
+  .compteur .wrap{display:flex;align-items:baseline;gap:1.2rem;flex-wrap:wrap}
+  .compteur .n{font-family:var(--sans);font-weight:700;font-size:clamp(3rem,9vw,5rem);line-height:1;letter-spacing:-.02em;color:var(--rose)}
+  .compteur .lbl{font-family:var(--sans);font-size:.95rem;letter-spacing:.02em;color:var(--doux);max-width:30ch}
+
+  /* ---- titres de section ---- */
+  .rev-titre,.mur-titre,.soutenir-titre,.partager-titre{
+    font-family:var(--sans);font-size:2.1rem;font-weight:700;letter-spacing:-.01em;margin-bottom:.6rem;color:var(--clair);
+  }
+
+  /* ---- vos droits ---- */
+  .droits{padding:4.5rem 0 1rem}
+  .droit{background:var(--surface);border:1px solid var(--trait);border-left:3px solid var(--aqua);border-radius:5px;padding:1.5rem 1.6rem 1.35rem;margin-bottom:1.4rem}
+  .droit h3{font-family:var(--sans);font-size:1.3rem;font-weight:600;color:var(--clair);margin-bottom:.7rem}
+  .droit p{color:var(--doux);margin-bottom:.8rem}
+  .droit p:last-child{margin-bottom:0}
+  .droit .loi{color:var(--clair);border-left:2px solid var(--rose);padding-left:1rem;font-style:italic;margin:.4rem 0 .9rem}
+  .droit strong{color:#fff}
+  .droit a{color:var(--aqua)}
+  .droits-avert{font-family:var(--sans);font-size:.82rem;color:var(--doux);opacity:.8;margin-top:1.4rem;max-width:64ch;line-height:1.55}
+  .mission{padding:4.5rem 0 1rem}
+  .mission-liste{list-style:none;max-width:64ch}
+  .mission-liste li{position:relative;padding-left:1.7rem;margin-bottom:1.1rem;color:var(--doux);font-size:1.06rem;line-height:1.55}
+  .mission-liste li::before{content:"→";position:absolute;left:0;color:var(--aqua);font-family:var(--sans);font-weight:700}
+  .mission-liste strong{color:var(--clair);font-weight:700}
+  .mission-liste a{color:var(--aqua)}
+  .questions-liste{list-style:none;counter-reset:q;max-width:66ch;margin-top:1.6rem}
+  .questions-liste li{counter-increment:q;position:relative;padding-left:2.3rem;margin-bottom:1.15rem;color:var(--doux);font-size:1.04rem;line-height:1.55}
+  .questions-liste li::before{content:counter(q);position:absolute;left:0;top:-.05rem;color:var(--aqua);font-family:var(--sans);font-weight:700;font-size:1.1rem}
+  .questions-liste strong{color:var(--clair);font-weight:700}
+  .questions-pied{margin-top:1.5rem;color:var(--doux);max-width:66ch}
+  .questions-pied strong{color:var(--clair)}
+  .mission-note{max-width:64ch;margin-top:1.6rem;padding-left:1.1rem;border-left:3px solid var(--rose);color:var(--doux);font-size:1.02rem;line-height:1.55}
+  .mission-note strong{color:var(--clair)}
+  .mission-note a{color:var(--aqua)}
+  .bientot a{color:var(--aqua)}
+  .qui-box a{color:var(--aqua)}
+
+  /* ---- revendications ---- */
+  .revendications{padding:4.5rem 0 1rem}
+  .rev-intro{font-family:var(--sans);font-size:.98rem;color:var(--doux);margin-bottom:2.6rem;max-width:60ch}
+  .bloc{background:var(--surface);border:1px solid var(--trait);border-radius:5px;padding:1.5rem 1.6rem 1.35rem;margin-bottom:1.4rem}
+  .bloc-tete{display:flex;align-items:baseline;gap:.9rem;margin-bottom:.9rem;flex-wrap:wrap}
+  .bloc-num{flex:none;font-family:var(--sans);font-size:.9rem;font-weight:700;color:var(--aqua);background:var(--surface-2);padding:.15rem .6rem;border-radius:3px}
+  .bloc.fer .bloc-num{background:var(--degrade);color:var(--nuit)}
+  .bloc-titre{font-family:var(--sans);font-size:1.3rem;font-weight:600;line-height:1.25;color:var(--clair)}
+  .fer-tag{align-self:center;font-family:var(--sans);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--rose);border:1px solid var(--rose);padding:.12rem .5rem;border-radius:3px}
+  .bloc-liste{list-style:none}
+  .bloc-liste li{position:relative;padding-left:1.4rem;margin-bottom:.7rem;color:var(--doux);font-size:1.02rem}
+  .bloc-liste li:last-child{margin-bottom:0}
+  .bloc-liste li::before{content:"—";position:absolute;left:0;color:var(--rose)}
+  .bloc-liste strong{color:#fff;font-weight:700}
+
+  /* ---- propositions ---- */
+  .propositions-titre{font-family:var(--sans);font-size:.8rem;letter-spacing:.06em;color:var(--doux);margin:2.4rem 0 1.2rem;display:none}
+  .proposition{background:var(--surface);border:1px dashed var(--doux);border-radius:5px;padding:1.1rem 1.3rem;margin-bottom:1rem}
+  .proposition .ptag{display:inline-block;font-family:var(--sans);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--rose);border:1px solid var(--rose);padding:.1rem .45rem;margin-bottom:.6rem;border-radius:3px}
+  .proposition .ptitre{font-family:var(--sans);font-size:1.1rem;color:var(--clair);margin-bottom:.35rem}
+  .proposition .ptxt{font-size:.98rem;color:var(--doux)}
+  .proposer{background:var(--surface);border:1px solid var(--trait);border-radius:5px;padding:1.8rem 1.9rem;margin-top:1.8rem}
+  .proposer h3{font-family:var(--sans);font-size:1.35rem;font-weight:600;margin-bottom:.5rem;color:var(--clair)}
+  .proposer > p{font-family:var(--sans);font-size:.92rem;color:var(--doux);margin-bottom:1.6rem;max-width:56ch}
+
+  /* ---- horizon ---- */
+  .horizon{background:var(--surface-2);padding:4rem 0;position:relative;overflow:hidden}
+  .horizon .wrap{position:relative;z-index:1}
+  .horizon::after{content:"";position:absolute;right:-160px;top:-90px;width:460px;height:460px;background:radial-gradient(circle at 32% 32%,rgba(236,72,153,.30),transparent 60%),radial-gradient(circle at 70% 68%,rgba(79,214,193,.26),transparent 60%);filter:blur(18px);pointer-events:none}
+  .horizon .kicker{font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--aqua);margin-bottom:1.2rem}
+  .horizon h2{font-family:var(--sans);font-size:clamp(1.8rem,4.5vw,2.4rem);font-weight:700;line-height:1.18;letter-spacing:-.01em;margin-bottom:1.5rem;max-width:24ch;color:var(--clair)}
+  .horizon p{font-size:1.1rem;margin-bottom:1.2rem;max-width:60ch;color:var(--clair);opacity:.95}
+  .horizon .volonte,.lancement .volonte{font-style:normal;font-weight:600;color:var(--aqua)}
+
+  /* ---- mur ---- */
+  .mur{padding:4.5rem 0 2rem}
+  .mur .wrap{max-width:900px}
+  .mur-intro{font-family:var(--sans);font-size:.95rem;color:var(--doux);margin-bottom:2.8rem;max-width:56ch}
+  .mur-charte{background:var(--surface-2);border-left:3px solid var(--aqua);border-radius:6px;padding:1.3rem 1.6rem;margin:0 0 2.8rem;max-width:66ch;font-family:var(--sans)}
+  .mur-charte-titre{font-weight:700;color:var(--clair);font-size:1rem;margin-bottom:.85rem}
+  .mur-charte ul{list-style:none;margin:0}
+  .mur-charte li{color:var(--doux);font-size:.95rem;line-height:1.55;margin-bottom:.6rem;padding-left:1.3rem;position:relative}
+  .mur-charte li::before{content:"\2014";position:absolute;left:0;color:var(--aqua)}
+  .mur-charte strong{color:var(--aqua);font-weight:700}
+  .mur-charte-pied{color:var(--clair);font-size:.95rem;margin-top:.9rem;font-style:italic}
+  .temoignages{columns:2;column-gap:2.4rem}
+  @media(max-width:720px){.temoignages{columns:1}}
+  .bref{background:var(--surface);border:1px solid var(--trait);border-left:3px solid var(--aqua);border-radius:6px;padding:1.5rem 1.6rem 1.1rem;margin:1.6rem 0 2.4rem}
+  .bref-titre{font-family:var(--sans);font-weight:800;font-size:1.15rem;margin-bottom:.9rem;color:var(--clair)}
+  .bref-liste{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.55rem 1.6rem}
+  .bref-liste a{display:flex;gap:.7rem;align-items:flex-start;text-decoration:none;color:#dbe0f2;line-height:1.45;font-size:.97rem}
+  .bref-liste a:hover strong{color:var(--aqua)}
+  .bref-liste strong{color:var(--clair)}
+  .bref-n{flex:0 0 1.7rem;height:1.7rem;border-radius:50%;background:var(--aqua);color:var(--nuit,#222a4d);font-family:var(--sans);font-weight:800;font-size:.85rem;display:flex;align-items:center;justify-content:center;margin-top:.05rem}
+  .bref-note{font-family:var(--sans);font-size:.8rem;color:var(--doux,#a2a9cf);margin-top:1rem}
+  @media(max-width:760px){.bref-liste{grid-template-columns:1fr}}
+  .temoin{break-inside:avoid;background:var(--surface);border:1px solid var(--trait);border-radius:6px;padding:1.6rem 1.7rem 1.35rem;margin-bottom:1.9rem}
+  .temoin .je{font-style:italic;font-size:1.08rem;margin-bottom:.85rem;color:var(--clair)}
+  .temoin p{font-size:1.02rem;line-height:1.72;color:#dbe0f2;margin-bottom:1rem}
+  .temoin p:last-of-type{margin-bottom:1.1rem}
+  .temoin .fort{color:var(--aqua);font-weight:600}
+  .temoin .meta{font-family:var(--sans);font-size:.75rem;letter-spacing:.03em;color:var(--aqua);border-top:1px solid var(--trait);padding-top:.85rem}
+  .temoin--lead{column-span:all;border-left:3px solid var(--rose);padding:2rem 2.1rem 1.7rem;margin-bottom:2.2rem}
+  .temoin--lead:not(:first-child){margin-top:2.6rem}
+  .temoin--lead p{max-width:66ch}
+  .temoin--lead .sommation{color:var(--rose);font-weight:600;max-width:66ch}
+
+  /* ---- qui ---- */
+  .qui{background:var(--surface-2);padding:4rem 0}
+  .sources-inline{display:block;font-size:.82rem;color:var(--doux);margin-top:.35rem}
+  .sources-inline a{color:var(--aqua)}
+  .faq{padding:4rem 0}
+  .faq-liste{margin-top:1.4rem}
+  .faq details{background:var(--surface);border:1px solid var(--trait);border-radius:5px;margin-bottom:.8rem;padding:0 1.3rem}
+  .faq details[open]{border-left:3px solid var(--aqua)}
+  .faq summary{cursor:pointer;list-style:none;font-family:var(--sans);font-weight:600;font-size:1.05rem;color:var(--clair);padding:1.05rem 1.6rem 1.05rem 0;position:relative}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";position:absolute;right:0;top:.9rem;font-size:1.3rem;color:var(--aqua)}
+  .faq details[open] summary::after{content:"–"}
+  .faq summary:focus-visible{outline:3px solid var(--aqua);outline-offset:3px}
+  .faq .rep{padding:0 0 1.1rem}
+  .faq .rep p{color:var(--doux);font-size:1rem;margin-bottom:.75rem}
+  .faq .rep a{color:var(--aqua)}
+
+  .qui-box{background:var(--surface);border:1px solid var(--trait);border-left:3px solid var(--rose);border-radius:5px;padding:1.8rem 1.9rem;max-width:66ch}
+  .qui-box h2{font-family:var(--sans);font-size:1.5rem;font-weight:600;margin-bottom:1rem;color:var(--clair)}
+  .qui-box p{font-size:1.02rem;color:var(--doux);margin-bottom:.9rem}
+  .qui-box p:last-child{margin-bottom:0}
+  .qui-box .nom{color:var(--aqua);font-style:italic}
+  .qui-box .charte{margin-top:1.3rem;padding-top:1.3rem;border-top:1px solid var(--trait);color:var(--clair);font-size:1.02rem}
+
+  /* ---- ajouter ---- */
+  .ajouter{padding:4.5rem 0}
+  .ajouter h2{font-family:var(--sans);font-size:2rem;font-weight:700;margin-bottom:.5rem;color:var(--clair)}
+  .ajouter .sous{font-family:var(--sans);font-size:.98rem;color:var(--doux);margin-bottom:2.2rem;max-width:56ch}
+  .champ{margin-bottom:1.3rem}
+  .champ label{display:block;font-family:var(--sans);font-size:.8rem;letter-spacing:.04em;color:var(--clair);margin-bottom:.45rem}
+  .champ .aide{color:var(--doux);font-weight:400;text-transform:none;letter-spacing:0}
+  input[type=text],textarea,select{width:100%;font-family:"Georgia",serif;font-size:1rem;padding:.8rem .9rem;border:1px solid var(--trait);border-radius:4px;background:var(--surface);color:var(--clair)}
+  input[type=text]:focus,textarea:focus,select:focus{outline:none;border-color:var(--aqua);box-shadow:0 0 0 3px rgba(79,214,193,.2)}
+  textarea{min-height:130px;resize:vertical;line-height:1.55}
+  select{-webkit-appearance:none;appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--doux) 50%),linear-gradient(135deg,var(--doux) 50%,transparent 50%);background-position:calc(100% - 18px) 55%,calc(100% - 13px) 55%;background-size:5px 5px,5px 5px;background-repeat:no-repeat}
+  .rgpd{font-family:var(--sans);font-size:.8rem;color:var(--doux);background:var(--surface);border:1px solid var(--trait);border-radius:4px;padding:.9rem 1rem;margin-bottom:1.4rem;line-height:1.5}
+  .rgpd strong{color:var(--clair)}
+  .merci{display:none;background:var(--degrade);color:var(--nuit);padding:1.1rem 1.3rem;border-radius:4px;font-family:var(--sans);font-size:.95rem;font-weight:600;margin-top:1.2rem}
+  .cases{display:flex;flex-direction:column;gap:.55rem}
+  .cases label{display:flex;align-items:flex-start;gap:.6rem;font-family:"Georgia",serif;font-size:1rem;letter-spacing:0;color:var(--clair);line-height:1.4;cursor:pointer;margin:0}
+  .cases input[type=checkbox]{margin-top:.2rem;width:1.05rem;height:1.05rem;accent-color:var(--rose);flex:none}
+  .champ-duo{display:flex;gap:1.2rem;flex-wrap:wrap}
+  .champ-duo > div{flex:1 1 220px}
+  .aide-zone{font-family:var(--sans);font-size:.8rem;color:var(--doux);margin:-.5rem 0 1.4rem;line-height:1.5}
+  .attestation{background:var(--surface);border:1px solid var(--trait);border-left:3px solid var(--rose);border-radius:4px;padding:1rem 1.1rem;margin-bottom:1.4rem}
+  .attestation label{display:flex;align-items:flex-start;gap:.6rem;font-family:var(--sans);font-size:.9rem;color:var(--clair);line-height:1.45;cursor:pointer;margin:0}
+  .attestation input[type=checkbox]{margin-top:.15rem;width:1.05rem;height:1.05rem;accent-color:var(--rose);flex:none}
+  .attestation.invalid{box-shadow:0 0 0 3px rgba(236,72,153,.3)}
+  .bientot{background:var(--surface);border:1px solid var(--trait);border-left:3px solid var(--aqua);border-radius:5px;padding:1.6rem 1.7rem;max-width:60ch}
+  .bientot-titre{font-family:var(--sans);font-size:1.3rem;font-weight:600;color:var(--clair);margin-bottom:.7rem}
+  .bientot p{color:var(--doux);margin:0}
+
+  /* ---- soutenir ---- */
+  .soutenir{background:var(--surface-2);padding:4.5rem 0}
+  .soutenir-intro{font-family:var(--sans);font-size:.98rem;color:var(--doux);margin-bottom:2.4rem;max-width:62ch}
+  .dons{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.4rem}
+  .don{background:var(--surface);border:1px solid var(--trait);border-top:3px solid var(--rose);border-radius:5px;padding:1.5rem 1.5rem 1.3rem}
+  .don-titre{font-family:var(--sans);font-size:1.2rem;font-weight:600;color:var(--clair);margin-bottom:.6rem}
+  .don p{font-size:1rem;color:var(--doux);margin:0}
+  .don-cta{margin-top:2rem}
+  .don-bientot{font-family:var(--sans);font-size:.9rem;color:var(--doux);font-style:italic}
+  .don-transparence{margin-top:1.8rem;padding:1.2rem 1.4rem;background:var(--surface);border-left:3px solid var(--aqua);border-radius:4px;font-size:1.02rem;color:var(--clair);max-width:66ch}
+  .don-transparence strong{color:#fff}
+
+  /* ---- partager ---- */
+  .partager{padding:4.5rem 0}
+  .partager-intro{font-family:var(--sans);font-size:.98rem;color:var(--doux);margin-bottom:2rem;max-width:60ch}
+  .partager-intro strong{color:var(--aqua)}
+  .partages{display:flex;flex-wrap:wrap;gap:.7rem}
+  .partage{font-family:var(--sans);font-size:.9rem;letter-spacing:.02em;color:var(--clair);background:transparent;border:1px solid var(--trait);border-radius:6px;padding:.6rem 1.1rem;line-height:1;text-decoration:none;cursor:pointer;transition:all .15s ease}
+  .partage:hover{background:var(--degrade);color:var(--nuit);border-color:transparent}
+  .copie-ok{font-family:var(--sans);font-size:.85rem;color:var(--aqua);margin-top:.9rem;display:none}
+
+  /* ---- footer ---- */
+  footer{background:var(--surface-2);color:var(--doux);padding:2.8rem 0;font-family:var(--sans);font-size:.82rem;line-height:1.7;border-top:1px solid var(--trait)}
+  footer .wrap{opacity:1}
+  footer a{color:var(--aqua)}
+  .foot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.5rem 2rem}
+  .foot-lbl{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--doux);opacity:.75;margin-bottom:.5rem}
+  .foot-col p{color:var(--doux);max-width:36ch;margin:0}
+  .foot-note{opacity:.6;font-style:italic}
+  .foot-bas{margin-top:2rem;padding-top:1.1rem;border-top:1px solid var(--trait);opacity:.6}
+
+  /* dégradé de texte (avec repli si non supporté) */
+  @supports ((-webkit-background-clip:text) or (background-clip:text)){
+    h1 em,.compteur .n,.horizon .volonte,.lancement .volonte{background:var(--degrade);-webkit-background-clip:text;background-clip:text;color:transparent}
+  }
+
+  @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+  /* ---- navigation collante ---- */
+  html{scroll-behavior:smooth}
+  section,header.hero{scroll-margin-top:62px}
+  .topnav{position:sticky;top:0;z-index:100;background:rgba(25,31,61,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--trait)}
+  .topnav-wrap{max-width:1500px;margin:0 auto;padding:.6rem 1.3rem;display:flex;align-items:center;gap:1.2rem}
+  .topnav-brand{font-family:var(--sans);font-weight:700;color:var(--clair);text-decoration:none;font-size:1rem;white-space:nowrap;letter-spacing:.01em}
+  .topnav-links{display:flex;align-items:center;gap:.3rem;flex:1;justify-content:center}
+  .topnav-links .lien,.topnav .menu>summary{font-family:var(--sans);font-size:.92rem;font-weight:600;color:var(--clair);text-decoration:none;white-space:nowrap;padding:.45rem .75rem;border-radius:6px;cursor:pointer;list-style:none;transition:background .15s}
+  .topnav .menu>summary::-webkit-details-marker{display:none}
+  .topnav .menu>summary::after{content:"";display:inline-block;width:.38rem;height:.38rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:0 0 .2rem .45rem;opacity:.7;transition:transform .15s}
+  .topnav .menu[open]>summary::after{transform:rotate(225deg);margin-bottom:-.05rem}
+  .topnav-links .lien:hover,.topnav .menu>summary:hover,.topnav .menu[open]>summary{background:rgba(255,255,255,.07)}
+  .topnav .menu{position:relative}
+  .topnav .drop{position:absolute;top:calc(100% + .45rem);left:0;min-width:17rem;background:var(--surface,#232a52);border:1px solid var(--trait);border-radius:10px;padding:.4rem;box-shadow:0 14px 34px rgba(0,0,0,.35);display:grid;z-index:110}
+  .topnav .drop-d{left:auto;right:0}
+  .topnav .drop a{display:block;padding:.55rem .7rem;border-radius:6px;text-decoration:none;font-family:var(--sans)}
+  .topnav .drop a:hover,.topnav .drop a:focus-visible{background:rgba(255,255,255,.07)}
+  .topnav .drop b{display:block;color:var(--clair);font-size:.9rem;font-weight:600}
+  .topnav .drop span{display:block;color:var(--doux);font-size:.78rem;margin-top:.1rem}
+  .topnav-cta{font-family:var(--sans);font-size:.88rem;font-weight:600;color:#fff;background:var(--rose);padding:.5rem 1rem;border-radius:999px;text-decoration:none;white-space:nowrap}
+  .topnav-cta:hover{filter:brightness(1.06)}
+  @media(max-width:860px){
+    .topnav-brand{display:none}
+    .topnav-wrap{padding:.5rem .7rem;gap:.5rem}
+    .topnav-links{justify-content:flex-start;gap:0;overflow-x:auto;scrollbar-width:none}
+    .topnav-links::-webkit-scrollbar{display:none}
+    .topnav-links .lien,.topnav .menu>summary{font-size:.82rem;padding:.4rem .5rem}
+    .topnav .menu{position:static}
+    .topnav .drop,.topnav .drop-d{position:fixed;top:3.1rem;left:.6rem;right:.6rem;min-width:0;max-height:75vh;overflow-y:auto}
+    .topnav-cta{font-size:.8rem;padding:.42rem .8rem}
+  }
+  /* ---- newsletter ---- */
+  .newsletter{padding:4rem 0}
+  .news-form{display:flex;gap:.7rem;flex-wrap:wrap;max-width:34rem;margin-top:1.7rem}
+  .news-hp{position:absolute;left:-9999px}
+  .news-input{flex:1;min-width:14rem;background:var(--surface);border:1px solid var(--trait);border-radius:6px;padding:.78rem .95rem;color:var(--clair);font-size:1rem;font-family:var(--sans)}
+  .news-input::placeholder{color:var(--doux)}
+  .news-input:focus{outline:none;border-color:var(--aqua)}
+  .news-btn{background:var(--rose);color:#fff;border:none;border-radius:6px;padding:.78rem 1.35rem;font-family:var(--sans);font-weight:600;font-size:.95rem;cursor:pointer;white-space:nowrap}
+  .news-btn:hover{filter:brightness(1.06)}
+  .news-ok{margin-top:.9rem;color:var(--aqua);font-family:var(--sans);font-size:.9rem}
+  .news-err{margin-top:.9rem;color:var(--rose);font-family:var(--sans);font-size:.9rem}
+  .partager-intro a{color:var(--aqua)}
+  .li-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem .9rem;margin-top:.8rem}
+  .btn-mini{display:inline-block;font-family:var(--sans);font-size:.85rem;font-weight:600;color:#fff;background:var(--rose);padding:.42rem .9rem;border-radius:999px;text-decoration:none;white-space:nowrap}
+  .btn-mini:hover{filter:brightness(1.06)}
+  .li-invite{font-family:var(--sans);font-size:.9rem;color:var(--doux)}
+  .li-invite a{color:var(--aqua)}
+  .hanna-lien{margin-top:.75rem;font-family:var(--sans);font-size:.85rem}
+  .hanna-lien a{color:var(--aqua);text-decoration:none;border-bottom:1px solid rgba(79,214,193,.4)}
+  .hanna-lien a:hover{border-bottom-color:var(--aqua)}
+  .cartes-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.1rem;margin-top:1.6rem}
+  .carte-img{width:100%;height:auto;border-radius:10px;border:1px solid rgba(255,255,255,.08);display:block;transition:transform .15s ease}
+  .carte-img:hover{transform:translateY(-3px)}
+  .btn-ghost{background:transparent;border:1px solid var(--aqua);color:var(--aqua)}
+  .btn-ghost:hover{background:var(--aqua);color:#222a4d}
+  .cta-zone .btn-ghost{margin-left:.7rem}
+  .position-doc{background:var(--surface-2);border-left:3px solid var(--rose);border-radius:8px;padding:1.6rem 1.8rem;max-width:62ch;margin-top:1.6rem}
+  .position-doc-meta{font-family:var(--sans);font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--aqua);text-transform:uppercase;margin-bottom:.6rem}
+  .position-doc-titre{font-family:var(--sans);font-weight:700;color:var(--clair);font-size:1.15rem;line-height:1.35;margin-bottom:.9rem}
+  .position-doc-texte{color:#dbe0f2;font-size:.98rem;line-height:1.65;margin-bottom:1.2rem}
+  .position-doc-texte a{color:var(--aqua);text-decoration:underline}
+  .position-doc .btn+.btn{margin-left:.6rem}
+  .position-doc-quote{font-style:italic;color:var(--doux);font-size:.98rem;line-height:1.5;margin-bottom:1.2rem}
+
+  .imprimer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem;margin-top:1.8rem}
+  .imp{background:var(--surface);border:1px solid var(--trait);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+  .imp img{width:100%;aspect-ratio:4/3;object-fit:contain;object-position:center;background:#fff;display:block}
+  .imp-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+  .imp h3{font-size:1.15rem;color:var(--clair)}
+  .imp .fmt{font-family:var(--sans);font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--aqua)}
+  .imp p{font-size:.95rem;line-height:1.5;color:var(--doux)}
+  .imp .btn{margin-top:auto;text-align:center;padding:.8rem 1rem}
+  section.imprimer{padding:4.5rem 0}
+
+  a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!important;font:inherit!important}
+  .temoin a{color:var(--aqua);text-decoration:underline;text-underline-offset:2px}
+  .faq .rep a,.partager-intro a,.mission-liste a,.mission-note a,.qui-box a,.droit a,.sources-inline a,footer a{text-decoration:underline;text-underline-offset:2px}
+  .temoin .nouveau{display:inline-block;margin-left:.5rem;font-family:var(--sans);font-style:normal;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--nuit);background:var(--degrade);padding:.15rem .5rem;border-radius:20px;vertical-align:2px}
+  .bloc-liste a{color:var(--aqua)}
+  .lea-pied{display:flex;justify-content:space-between;align-items:center;gap:.8rem;margin-top:.7rem;font-family:var(--sans);font-size:.75rem}
+  .lea-num{color:var(--doux);text-decoration:none}
+  .lea-num:hover{color:var(--aqua)}
+  .lea-partager{background:none;border:1px solid var(--trait);color:var(--doux);border-radius:999px;padding:.3rem .8rem;font:inherit;cursor:pointer}
+  .lea-partager:hover{color:var(--aqua);border-color:var(--aqua)}
+  .temoin.cible{outline:2px solid var(--aqua);outline-offset:4px}
+  .mur-outils{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin:0 0 1.6rem}
+  .mur-outils input{flex:1 1 260px;max-width:440px;background:var(--surface);border:1px solid var(--trait);color:inherit;border-radius:6px;padding:.6rem .8rem;font-family:var(--sans);font-size:.95rem}
+  .mur-outils span{font-family:var(--sans);font-size:.85rem;color:var(--doux)}
+  .lea-toast{position:fixed;left:50%;bottom:1.5rem;transform:translateX(-50%);background:var(--aqua);color:#111;font-family:var(--sans);font-size:.9rem;padding:.55rem 1rem;border-radius:999px;display:none;z-index:99}
+  .mur-recent{font-family:var(--sans);font-size:.85rem;color:var(--doux);margin:-.5rem 0 1.5rem}
+  .glossaire dt{font-weight:700;color:var(--clair);margin-top:.7rem}
+  .glossaire dd{margin:.15rem 0 0;color:#dbe0f2}
+  .baro-bandeau{background:linear-gradient(90deg,#3a2a5e,#26406e);border-bottom:1px solid var(--trait)}
+  .baro-bandeau .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.4rem;padding-top:1.1rem;padding-bottom:1.1rem}
+  .baro-tag{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--nuit);background:var(--degrade);padding:.2rem .6rem;border-radius:20px}
+  .baro-txt{flex:1 1 320px;font-family:var(--sans);font-size:1.02rem;color:var(--clair);line-height:1.4}
+  .baro-txt strong{color:#ff8cc0}
+  .baro-btns{display:flex;gap:.6rem;flex-wrap:wrap}
+  .baro-btns a{font-family:var(--sans);font-size:.9rem;font-weight:600;text-decoration:none;padding:.55rem 1rem;border-radius:999px;white-space:nowrap}
+  .baro-btns .b1{background:var(--rose);color:#fff}
+  .baro-btns .b2{border:1px solid var(--aqua);color:var(--aqua)}
+.immediat{background:var(--surface);border:1px solid var(--trait);border-left:3px solid var(--rose);border-radius:6px;padding:1.4rem 1.6rem 1.1rem;margin:0 0 1.6rem}
+.immediat-titre{font-family:var(--sans);font-weight:800;font-size:1.15rem;color:var(--clair);margin-bottom:.3rem}
+.immediat-sous{font-family:var(--sans);font-size:.88rem;color:var(--doux);margin-bottom:1rem}
+.immediat ol{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.immediat li{font-family:var(--sans);font-size:.95rem;color:var(--clair);line-height:1.45}
+.immediat li strong{display:block;font-size:1rem;margin-bottom:.2rem}
+.immediat .imm-qui{display:block;color:var(--doux);font-size:.86rem}
+.immediat .imm-qui b{color:var(--aqua);font-weight:700}
+.carte-note{font-family:var(--sans);font-size:.9rem;color:var(--doux);margin:-1.4rem 0 2.4rem;max-width:62ch}
+.etat{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1.2rem 0 1rem}
+.etat-col{background:var(--surface);border:1px solid var(--trait);border-radius:6px;padding:1.1rem 1.2rem}
+.etat-col h4{font-family:var(--sans);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--aqua);margin:0 0 .6rem}
+.etat-col ul{margin:0;padding-left:1.1rem;font-family:var(--sans);font-size:.9rem;color:var(--clair);line-height:1.45}
+.etat-col li{margin-bottom:.45rem}
+.etat-col a,.carte-note a{color:var(--aqua)}
+.etat-col.obtenu h4{color:var(--rose)}
+.etat-col p{font-family:var(--sans);font-size:.9rem;color:var(--clair);margin:0}
+.titu{background:var(--surface);border:1px solid var(--trait);border-left:3px solid var(--aqua);border-radius:6px;padding:1.3rem 1.5rem;margin:2rem 0 1.2rem}
+.titu h3,.etat-wrap h3{font-family:var(--sans);font-size:1.15rem;font-weight:800;color:var(--clair);margin:0 0 .7rem}
+.titu ol{margin:0;padding-left:1.2rem;font-family:var(--sans);font-size:.95rem;color:var(--clair);line-height:1.5}
+.titu li{margin-bottom:.5rem}
+.etat-wrap{margin:2.2rem 0 1rem}
+.etat-wrap .sous{font-family:var(--sans);font-size:.9rem;color:var(--doux);max-width:62ch}
+@media (max-width:720px){.etat{grid-template-columns:1fr}}
+  .dix-s{margin:1.4rem 0 2.6rem;padding:1.4rem 1.5rem;background:var(--surface-2);border:1px solid var(--trait);border-top:4px solid var(--rose);border-radius:10px;font-family:var(--sans)}
+  .dix-s-accroche{font-size:clamp(1.15rem,2.6vw,1.45rem);line-height:1.35;color:var(--clair);margin:0 0 1.2rem}
+  .dix-s-accroche strong{color:var(--rose)}
+  .dix-s-constats{list-style:none;margin:0 0 1.2rem;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.7rem}
+  @media (min-width:641px){.dix-s-constats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  .dix-s-qui{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin:0 0 1.1rem;font-size:.82rem}
+  .dix-s-qui span{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--rose);margin-right:.2rem}
+  .dix-s-qui i{font-style:normal;color:var(--clair);background:rgba(236,72,153,.14);border:1px solid rgba(236,72,153,.35);border-radius:999px;padding:.18rem .65rem}
+  .dix-s-constats li{background:rgba(255,255,255,.05);border-radius:8px;padding:.8rem .9rem;border-left:3px solid var(--aqua)}
+  .dix-s-constats b{display:block;font-size:1rem;font-weight:800;line-height:1.25;color:var(--aqua);margin-bottom:.3rem}
+  .dix-s-constats span{display:block;font-size:.84rem;line-height:1.45;color:var(--doux)}
+  .dix-s-demande a{color:var(--aqua);font-weight:700;white-space:nowrap}
+  .dix-s-demande{font-size:1rem;line-height:1.5;color:var(--clair);margin:0 0 1.1rem}
+  .dix-s-demande span{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--rose);margin-right:.4rem}
+  .dix-s-btns{display:flex;flex-wrap:wrap;gap:.6rem}
+  .dix-s-btns a{font-weight:700;font-size:.9rem;text-decoration:none;padding:.6rem 1.1rem;border-radius:999px}
+  .dix-s-btns .d1{background:var(--rose);color:#fff}
+  .dix-s-btns .d2{border:1.5px solid var(--aqua);color:var(--aqua)}
+  .dix-s-btns a:hover{opacity:.85}
+  @media (max-width:640px){.dix-s{padding:1.1rem 1rem}.dix-s-constats{grid-template-columns:1fr;gap:.5rem}}
+  .vers-mur{display:inline-block;margin-top:.9rem;background:linear-gradient(90deg,var(--rose),var(--aqua));color:#111;font-weight:700;font-size:.95rem;letter-spacing:.01em;text-decoration:none;padding:.6rem 1.2rem;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+  .vers-mur:hover,.vers-mur:focus-visible{filter:brightness(1.08);transform:translateY(-1px)}
+  .piliers{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+  .piliers li{position:relative;background:var(--surface);border:1px solid var(--trait);border-radius:10px;padding:1.2rem 1.2rem 1.1rem 3.6rem;font-family:var(--sans)}
+  .piliers .p-n{position:absolute;left:1.1rem;top:1.05rem;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--degrade,linear-gradient(95deg,var(--rose),var(--aqua)));color:#111;font-weight:800;font-size:.95rem;display:flex;align-items:center;justify-content:center}
+  .piliers b{display:block;font-size:1.15rem;color:var(--clair);margin-bottom:.35rem}
+  .piliers p{color:var(--doux);font-size:.95rem;line-height:1.5;margin:0 0 .6rem}
+  .piliers a{color:var(--aqua);font-weight:700;font-size:.9rem;text-decoration:none}
+  .piliers a:hover{text-decoration:underline}
+  @media (max-width:640px){.piliers{grid-template-columns:1fr}}
+  .themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;margin-top:.9rem}
+  .theme{background:var(--surface);border:1px solid var(--trait);border-radius:10px;padding:1rem 1.1rem;font-family:var(--sans)}
+  .theme h4{font-size:1.05rem;color:var(--clair);margin:0 0 .6rem;padding-bottom:.45rem;border-bottom:2px solid var(--rose)}
+  .theme ul{list-style:none;margin:0;padding:0}
+  .theme li{margin:0 0 .45rem}
+  .theme li a{display:flex;gap:.6rem;align-items:baseline;color:var(--doux);text-decoration:none;font-size:.93rem;line-height:1.4}
+  .theme li a:hover span:last-child{color:var(--clair);text-decoration:underline}
+  .theme .bref-n{flex:none;min-width:1.6rem;text-align:center;font-weight:800;font-size:.8rem;color:#111;background:var(--aqua);border-radius:4px;padding:.05rem .3rem}
+  .rev-detail{margin-top:1.8rem;border-top:1px solid var(--trait);padding-top:1rem}
+  .rev-detail>summary{cursor:pointer;font-family:var(--sans);font-weight:700;font-size:1rem;color:var(--aqua);padding:.6rem 0;list-style:none}
+  .rev-detail>summary::-webkit-details-marker{display:none}
+  .rev-detail>summary::before{content:"+ ";font-weight:800}
+  .rev-detail[open]>summary::before{content:"− "}
+  .bloc{scroll-margin-top:70px}
+  @media (max-width:640px){.themes{grid-template-columns:1fr}}
+  .pli-btn{display:inline-flex;align-items:center;gap:.3rem;margin:.5rem 0 .2rem;background:none;border:1.5px solid var(--aqua);color:var(--aqua);font-family:var(--sans);font-weight:700;font-size:.85rem;padding:.38rem .9rem;border-radius:999px;cursor:pointer}
+  .pli-btn:hover,.pli-btn:focus-visible{background:var(--aqua);color:#111}
+  .pli{margin-top:.6rem}
+  .bloc .pli-btn{margin-top:.7rem}
+  .q-court .q-rest{display:none}
+  .position-doc .pli-btn{margin:.2rem 0 .8rem}
+  .titu-cta{margin-top:1rem;padding-top:.9rem;border-top:1px solid var(--trait);font-family:var(--sans)}
+  .titu-cta p{font-size:.95rem;line-height:1.5;color:var(--doux);margin:0 0 .8rem}
+  .titu-cta p strong{color:var(--clair)}
+  .titu-btns{display:flex;flex-wrap:wrap;gap:.5rem}
+  .titu-btns a{font-weight:700;font-size:.88rem;text-decoration:none;padding:.55rem 1rem;border-radius:999px}
+  .titu-btns .t1{background:var(--rose);color:#fff}
+  .titu-btns .t2{border:1.5px solid var(--aqua);color:var(--aqua)}
+  .titu-btns a:hover{opacity:.85}
+  .horizon .questionnaire{margin-top:2.6rem;padding-top:2rem;border-top:1px solid var(--trait)}
+  .horizon .q-titre{font-family:var(--sans);font-size:1.45rem;font-weight:700;color:var(--clair);margin:0 0 .8rem}
+  .horizon .questionnaire>p{font-family:var(--sans);font-size:1rem;color:var(--doux)}
+  .horizon .questionnaire .questions-pied{font-size:.95rem}
+  .horizon .propositions-wrap{margin-top:1.8rem}
+  .horizon .bientot{background:rgba(255,255,255,.04)}
+  .horizon .bientot-titre{font-size:1.1rem}
+  .horizon .bientot p{font-size:.95rem}
+</style>
+</head>
+<body>
+<style>
+  .en-note{font-family:var(--sans);font-size:.8rem;color:var(--doux);margin-top:.4rem}
+  .en-mur{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.1rem;margin-top:1.6rem}
+  .en-mur .temoin p{margin-bottom:.7rem}
+  .en-mur .src{font-family:var(--sans);font-size:.75rem;color:var(--doux)}
+  .en-mur .src a{color:var(--aqua)}
+  .en-sec{padding:3.2rem 0;border-top:1px solid var(--trait)}
+  .en-sec h2{font-size:1.7rem;margin-bottom:.8rem}
+  .en-sec p{margin-bottom:.9rem;max-width:48rem}
+  .en-list{margin:.6rem 0 1rem 1.2rem}
+  .en-list li{margin-bottom:.45rem}
+  .en-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-top:1rem}
+  .en-card{background:var(--surface);border:1px solid var(--trait);border-radius:10px;padding:1.1rem 1.2rem}
+  .en-card h3{font-size:1rem;margin-bottom:.4rem;color:var(--aqua)}
+  .en-card p{font-size:.95rem;margin:0}
+  .en-news{background:var(--surface-2);border-left:4px solid var(--rose);padding:1rem 1.2rem;margin:1.2rem 0;max-width:48rem}
+  .en-btn{display:inline-block;font-family:var(--sans);font-weight:700;padding:.65rem 1.1rem;border-radius:8px;text-decoration:none;margin:.3rem .4rem .3rem 0}
+  .en-btn.d1{background:var(--rose);color:#fff}
+  .en-btn.d2{border:1px solid var(--aqua);color:var(--aqua)}
+  .en-sec a{color:var(--aqua)}
+  .lang-switch{font-family:var(--sans);font-weight:700;font-size:.85rem;color:var(--clair);text-decoration:none;border:1px solid var(--trait);border-radius:6px;padding:.25rem .55rem;margin-right:.5rem}
+  @media(max-width:600px){.lang-switch{padding:.2rem .35rem;margin-right:.2rem;font-size:.72rem}}
+</style>
+
+<nav class="topnav" aria-label="Navigazione principale">
+<div class="topnav-wrap">
+<a href="#top" class="topnav-brand">#JeSuisLéa</a>
+<div class="topnav-links">
+<a href="#testimonies" class="lien">Testimonianze</a>
+<a href="#demands" class="lien">Rivendicazioni</a>
+<a href="#news" class="lien">Attualità</a>
+<a href="#about" class="lien">Chi siamo</a>
+<a href="#faq" class="lien">Domande</a>
+</div>
+<a href="index.html" class="lang-switch" lang="fr" hreflang="fr" title="Français">FR</a>
+<a href="en.html" class="lang-switch" lang="en" hreflang="en" title="English">EN</a>
+<a href="de.html" class="lang-switch" lang="de" hreflang="de" title="Deutsch">DE</a>
+<a href="es.html" class="lang-switch" lang="es" hreflang="es" title="Español">ES</a>
+<a href="pt.html" class="lang-switch" lang="pt" hreflang="pt" title="Português">PT</a>
+<a href="index.html#ajouter" class="topnav-cta">Testimonia</a>
+</div>
+</nav>
+
+<div class="bandeau admin">
+  <span>Movimento dei dottori di ricerca e del personale precario dell'università francese</span>
+  <span>Francia · 2026</span>
+</div>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <h1>Sono <em>Léa</em>.</h1>
+    <div class="dix-s">
+      <p class="dix-s-accroche">L'università francese va avanti grazie a migliaia di dottori di ricerca e di precari. <strong>Li paga male, li protegge poco, li tiene nell'incertezza e li logora.</strong></p>
+      <p class="dix-s-qui"><span>Léa è</span> <i>vacataire</i> <i>dottoranda senza borsa</i> <i>postdoc</i> <i>docente a tempo determinato (ATER)</i> <i>contrattista</i> <i>personale amministrativo, tecnico e delle biblioteche con contratti brevi</i> <i>ricercatrice straniera</i> <i>dottoressa di ricerca disoccupata</i></p>
+      <ul class="dix-s-constats">
+        <li><b>Un lavoro mal pagato</b><span>Si paga solo l'ora di lezione, spesso con mesi di ritardo. Preparazione, correzioni e sorveglianza degli esami no.</span></li>
+        <li><b>Diritti di serie B</b><span>Contratti a ore o brevissimi; per i vacataires niente ferie pagate né vera protezione sociale, nessuna prospettiva di un posto.</span></li>
+        <li><b>Molestie senza conseguenze</b><span>La precarietà rende rischioso parlare, e le sanzioni restano rare.</span></li>
+        <li><b>Disuguaglianze che si sommano</b><span>Sessismo, razzismo, abilismo, origine sociale: la precarietà aggrava ogni discriminazione.</span></li>
+        <li><b>Una vita in sospeso</b><span>Contratti a catena, traslochi forzati, disoccupazione tra un lavoro e l'altro, progetti familiari rimandati, permessi di soggiorno legati al contratto.</span></li>
+      </ul>
+      <div class="dix-s-btns"><a href="#testimonies" class="d1">Leggi le testimonianze</a><a href="#demands" class="d2">Le nostre rivendicazioni</a><a href="index.html#ajouter" class="d2">Testimonia</a></div>
+    </div>
+    <div class="manifeste">
+      <p>Ho un dottorato di ricerca. Otto anni di studi universitari, una tesi, anni di ricerca. Insegno in un'università francese. Per i miei studenti sono la loro docente. Sulla busta paga, quando finalmente arriva, sono una voce chiamata «ore complementari».</p>
+      <p>Il sabato sorveglio gli esami. La sera correggo i compiti. Rispondo alle email, preparo le lezioni, partecipo alle riunioni. Di tutto questo viene pagata una sola cosa: l'ora in cui sto davanti all'aula. Il resto l'università lo riceve gratis.</p>
+      <p class="paie">Spesso vengo pagata con mesi di ritardo. Se si contano le ore che lavoro davvero, guadagno meno del salario minimo. E niente mi garantisce che l'anno prossimo avranno ancora bisogno di me, né che esisterà mai un posto per qualcuno che hanno formato per dieci anni.</p>
+      <div class="hanna">
+        <p>In Germania si chiamava Hanna. Un ministero aveva inventato il personaggio per spiegare, sorridendo, perché i contratti a termine fossero normali, anzi utili all'innovazione. Migliaia di persone risposero: <strong>#IchBinHanna</strong>. E tutto il paese dovette discuterne.</p>
+      </div>
+      <p>In Francia mi chiamo Léa. Non sono un caso isolato né una sfortunata eccezione. Sono il funzionamento ordinario di un'università che si regge proprio sulle persone che si rifiuta di stabilizzare.</p>
+      <p><strong>Sono Léa. E tu?</strong></p>
+    </div>
+  </div>
+</header>
+
+<section class="en-sec" id="vacataire">
+  <div class="wrap">
+    <h2>Che cos'è un «vacataire»?</h2>
+    <div class="en-news">
+      <p>In Francia i <strong>vacataires</strong> sono docenti universitari pagati a ore. Decine di migliaia di dottorandi e dottori di ricerca insegnano così, quasi sempre senza un vero contratto di lavoro.</p>
+      <ul class="en-list">
+        <li>Si paga solo l'ora in aula: <strong>43,50 € lordi per ora di esercitazione</strong>. Preparazione, correzioni e sorveglianza degli esami sono «comprese», cioè non pagate.</li>
+        <li>I soldi arrivano spesso <strong>con mesi di ritardo</strong>, anche se dal 2022 la legge impone il pagamento mensile.</li>
+        <li>Niente ferie pagate, poca protezione sociale, nessuna garanzia di rinnovo l'anno successivo.</li>
+        <li>In teoria la «vacation» è pensata per professionisti che hanno già un lavoro principale. In pratica le università la usano per coprire esigenze permanenti: secondo l'Ispettorato generale, i vacataires svolgono circa <strong>un quinto di tutta la didattica</strong>, e secondo i nostri dati molto di più.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="en-sec" id="figures">
+  <div class="wrap">
+    <h2>I fatti in breve</h2>
+    <div class="en-grid">
+      <div class="en-card"><h3>43,50 € lordi</h3><p>La tariffa per un'ora di esercitazione, fissata da un decreto ministeriale nel 1989 e mai adeguata all'inflazione. Preparazione, correzioni e sorveglianze sono «comprese».</p></div>
+      <div class="en-card"><h3>Sotto il salario minimo</h3><p>Contando le ore davvero lavorate, i vacataires guadagnano meno del salario minimo francese (SMIC).</p></div>
+      <div class="en-card"><h3>Mesi di ritardo</h3><p>Dal 2022 la legge impone il pagamento mensile. La maggior parte delle università paga ancora una volta a semestre, a volte con sei-quindici mesi di ritardo.</p></div>
+      <div class="en-card"><h3>Oltre 500 testimonianze</h3><p>Raccolte da settembre 2026 su jesuislea.fr, da tutte le discipline e tutte le regioni.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="en-sec" id="testimonies">
+  <div class="wrap">
+    <h2>Il muro delle Léa: una selezione</h2>
+    <p>Oltre 500 persone hanno lasciato la loro testimonianza sul nostro muro, in francese. Eccone alcune tra le più forti, tradotte e abbreviate. Ognuna rimanda all'originale.</p>
+    <p class="en-note">Tutte le testimonianze sono pubblicate in forma anonima e con il consenso di chi le ha scritte.</p>
+    <div class="en-mur">
+      <div class="temoin"><p>«Siccome le mie lezioni venivano pagate a semestre e non ogni mese, la cassa degli assegni familiari (Caisse d'allocations familiales, CAF) mi ha accusata di nascondere redditi. Ho perso 29 dei 36 assegni mensili che mi spettavano dopo la nascita di mio figlio. <span class="fort">Ventiquattro ore di esercitazioni mi sono costate più di 5.700 € destinati a crescere mio figlio.</span>»</p><div class="meta">Dottoressa di ricerca, ex vacataire · Hauts-de-France</div><div class="src"><a href="index.html#lea-535">Originale (FR) n. 535</a></div></div>
+      <div class="temoin"><p>«Un dottorato in diritto internazionale, abilitazione nazionale immediata, un postdoc all'estero, pubblicazioni a raffica, e cinque tornate di candidature senza successo. Correzioni e sorveglianze non pagate, lezioni pagate in ritardo o mai, nessun diritto sociale durante la gravidanza… e <span class="fort">un collega che mi consigliava di vestirmi «in modo da sembrare scopabile» per farmi assumere.</span> Pensavo fosse colpa mia. Ci ho messo dieci anni a capire che non lo era.»</p><div class="meta">Dottoressa di ricerca in diritto internazionale</div><div class="src"><a href="index.html#lea-532">Originale (FR) n. 532</a></div></div>
+      <div class="temoin"><p>«Dieci anni di contratti a termine dopo il dottorato, da un postdoc all'altro in giro per la Francia. 25 concorsi. A un colloquio un membro della commissione mi ha chiesto: <span class="fort">"Che cosa ha fatto di tutto questo tempo dalla tesi? Ne ha approfittato per viaggiare, per prendersi del tempo per sé?"</span> Magari.»</p><div class="meta">Oggi docente di ruolo, dopo dieci anni di contratti a termine</div><div class="src"><a href="index.html#lea-528">Originale (FR) n. 528</a></div></div>
+      <div class="temoin"><p>«Ho insegnato più di 500 ore, partecipato a ogni riunione, aiutato il dipartimento ad andare avanti. Poi sono sparito dai radar. Il mio indirizzo email istituzionale è stato cancellato meno di un anno dopo la mia partenza. Né un grazie, né una parola. Ciao. <span class="fort">Sono uno dei fantasmi dell'università francese.</span>»</p><div class="meta">Dottore di ricerca in geografia · Tolosa</div><div class="src"><a href="index.html#lea-524">Originale (FR) n. 524</a></div></div>
+      <div class="temoin"><p>«L'università aveva urgente bisogno di qualcuno che sostituisse un docente di ruolo che non si presentava più a lezione. Mi hanno fatta cominciare prima di firmare il contratto. <span class="fort">Non sono mai stata pagata. Ufficialmente, lì non ho mai insegnato.</span> Non ho osato fare ricorso: in questo ambiente impari a non fare rumore se speri di essere assunta.»</p><div class="meta">Docente a contratto</div><div class="src"><a href="index.html#lea-523">Originale (FR) n. 523</a></div></div>
+      <div class="temoin"><p>«Più di 2.000 ore di insegnamento universitario, sempre in due, tre o quattro atenei contemporaneamente. Cominci a lavorare prima di firmare il contratto <span class="fort">e vieni pagata sei, nove, dodici, perfino quindici mesi dopo: è il mio record.</span>»</p><div class="meta">Dottore/ssa di ricerca, vacataire dal 2018 · Île-de-France</div><div class="src"><a href="index.html#lea-517">Originale (FR) n. 517</a></div></div>
+      <div class="temoin"><p>«Dopo anni di dottorato e di insegnamento in varie università, non ho trovato nessun posto che mi permettesse di vivere. <span class="fort">Per questo oggi faccio l'autista NCC a tempo pieno</span>, per guadagnare il minimo che l'università non mi ha mai dato, mentre la ricerca e l'insegnamento restano ciò per cui mi sono formato, e che continuo a fare, gratis.»</p><div class="meta">Dottore di ricerca in scienze sociali · Parigi</div><div class="src"><a href="index.html#lea-511">Originale (FR) n. 511</a></div></div>
+      <div class="temoin"><p>«Sono il rappresentante eletto dei vacataires nel mio istituto, e le risposte sono sempre le stesse: non dipende da noi, non è possibile, <span class="fort">non si suppone che lei ci viva, quindi non può lamentarsi.</span>»</p><div class="meta">Vacataire · Parigi</div><div class="src"><a href="index.html#lea-510">Originale (FR) n. 510</a></div></div>
+      <div class="temoin"><p>«Sono al quinto anno di dottorato, senza borsa e senza reddito. Il mio laboratorio ha approvato la mia trasferta a un convegno, ma non vuole anticipare i 300 € dell'albergo. <span class="fort">A una dottoranda senza reddito si chiede di prestare soldi all'università</span> per partecipare a un'attività scientifica che l'università stessa ha approvato. Se non ho i soldi, non ci vado.»</p><div class="meta">Dottoranda senza borsa · Auvergne-Rhône-Alpes</div><div class="src"><a href="index.html#lea-509">Originale (FR) n. 509</a></div></div>
+      <div class="temoin"><p>«Faccio un dottorato in cotutela con un'università straniera. L'accordo mi obbligava a passare sei mesi all'estero per seminari e un esame. Dopo un controllo, l'ufficio di collocamento mi ha cancellato dalle liste. <span class="fort">Ora devo restituire 6.500 €</span> e finire la tesi senza reddito e indebitato.»</p><div class="meta">Dottorando senza borsa · Île-de-France</div><div class="src"><a href="index.html#lea-501">Originale (FR) n. 501</a></div></div>
+      <div class="temoin"><p>«Vacataire dal 2007, dottoressa di ricerca, abilitata. Insegno dal primo anno alla magistrale, seguo le tesi e faccio ricerca a mie spese. <span class="fort">Insegno dalle 30 alle 40 ore a settimana per nove mesi</span> solo per arrivare a un minimo annuale. Non c'è mai stato futuro per me all'università.»</p><div class="meta">Dottoressa di ricerca, vacataire dal 2007 · Normandia</div><div class="src"><a href="index.html#lea-513">Originale (FR) n. 513</a></div></div>
+      <div class="temoin"><p>«Agrégée, dottoressa di ricerca, la mia tesi ha persino vinto un premio. L'anno scorso sono stata convocata a un solo colloquio, e ho trovato un incarico a termine a più di tre ore di treno da casa, senza alcun aiuto per viaggi o alloggio. <span class="fort">Undici anni di studi universitari, e guadagno 1.660 € al mese.</span>»</p><div class="meta">Dottoressa di ricerca in letteratura, docente a termine</div><div class="src"><a href="index.html#lea-522">Originale (FR) n. 522</a></div></div>
+      <div class="temoin"><p>«Un percorso "impeccabile": dottorato subito dopo la magistrale, borse vinte per concorso, poi un anno di disoccupazione e un contratto di insegnamento di 11 mesi. Non rinnovato. Ho dovuto lasciare l'appartamento e tornare a vivere da mia madre. <span class="fort">L'università ha impiegato sei settimane per mandarmi i documenti necessari per la disoccupazione</span>, e tre mesi per pagare un'indennità dovuta entro 30 giorni.»</p><div class="meta">Dottoressa di ricerca, ex docente a termine · Provenza-Alpi-Costa Azzurra</div><div class="src"><a href="index.html#lea-527">Originale (FR) n. 527</a></div></div>
+      <div class="temoin"><p>«Ho lasciato l'accademia dopo il dottorato in psicologia. Nel privato, per un posto nel mio stesso campo di ricerca, mi hanno detto: <span class="fort">"Agli psicologi non è mai stato chiesto un dottorato. Quindi consideriamo che lei abbia solo una laurea magistrale e nessuna esperienza."</span>»</p><div class="meta">Dottoressa di ricerca in psicologia · Hauts-de-France</div><div class="src"><a href="index.html#lea-529">Originale (FR) n. 529</a></div></div>
+      <div class="temoin"><p>«Dottorato, postdoc all'estero, una borsa europea, tre concorsi persi, l'ultimo da candidata interna. Ho lasciato la ricerca accademica. <span class="fort">Ho trovato un posto a tempo indeterminato in tre mesi.</span> Mi hanno detto: "Con un curriculum così brillante, è stata una fortuna per noi…" Viva la ricerca francese.»</p><div class="meta">Dottoressa di ricerca in microbiologia, project manager</div><div class="src"><a href="index.html#lea-534">Originale (FR) n. 534</a></div></div>
+      <div class="temoin"><p>«Sono una dottoressa di ricerca straniera in scienze sociali. Vivo in Francia da più di quindici anni; qui ho studiato, fatto ricerca e insegnato. Ogni anno ho dovuto rinnovare il permesso di soggiorno, con attese di sei-otto mesi. Ora devo dimostrare un reddito minimo per poter restare. <span class="fort">Come si costruisce una carriera quando non sai se fra qualche mese potrai ancora vivere nello stesso paese?</span>»</p><div class="meta">Dottoressa di ricerca straniera in scienze sociali · Île-de-France</div><div class="src"><a href="index.html#lea-536">Originale (FR) n. 536</a></div></div>
+      <div class="temoin"><p>«Il mio stipendio da docente a termine part-time, meno di 1.350 € al mese, non basta per casa, cibo e vestiti. Vado avanti solo grazie ai miei nonni. <span class="fort">Senza il loro sostegno, non avrei mai intrapreso questa strada.</span>»</p><div class="meta">Dottorando, docente a termine part-time · Parigi</div><div class="src"><a href="index.html#lea-525">Originale (FR) n. 525</a></div></div>
+      <div class="temoin"><p>«Mi avevano detto che senza un postdoc all'estero non avrei mai avuto un posto fisso in Francia. Così sono partito. Il mio istituto all'estero mi ha stabilizzato, con stipendio e condizioni molto migliori. <span class="fort">Vivo la mia situazione come una specie di esilio.</span> Che spreco per la Francia formare persone che finiscono per andarsene.»</p><div class="meta">Ricercatore all'estero</div><div class="src"><a href="index.html#lea-541">Originale (FR) n. 541</a></div></div>
+    </div>
+    <p style="margin-top:1.6rem"><a href="index.html#temoignages" class="en-btn d2">Leggi tutte le testimonianze (in francese)</a> <a href="index.html#ajouter" class="en-btn d1">Aggiungi la tua testimonianza</a></p>
+    <p class="en-note">Puoi scrivere la tua testimonianza in italiano. Il nostro gruppo la leggerà e la pubblicherà in forma anonima solo con il tuo consenso.</p>
+  </div>
+</section>
+
+<section class="en-sec" id="demands">
+  <div class="wrap">
+    <h2>Che cosa chiediamo</h2>
+    <p>Non lamentele, ma richieste precise e quantificate, ciascuna con un responsabile. Perché la precarietà all'università non è sfortuna. È un sistema.</p>
+    <div class="en-news"><p><strong>La nostra richiesta centrale: 80 € netti (circa 100 € lordi) per ogni ora realmente lavorata</strong>, compresi preparazione, correzioni e sorveglianze, pagati ogni mese.</p></div>
+    <h3 style="margin:1.2rem 0 .4rem">Tre richieste immediate</h3>
+    <p>Nessuna richiede una nuova legge o una grande riforma.</p>
+    <ol class="en-list">
+      <li><strong>Pagare i vacataires ogni mese, con interessi in caso di ritardo.</strong> È legge dal 2022; va solo applicata, a partire dalla busta paga di gennaio 2027.</li>
+      <li><strong>Aumentare la tariffa oraria.</strong> È fissata da un semplice decreto ministeriale, ferma in termini reali dal 1989, e si può alzare senza passare dal Parlamento.</li>
+      <li><strong>Una commissione parlamentare d'inchiesta sulla precarietà nell'università e nella ricerca</strong>, per accertare i fatti ateneo per ateneo, entro giugno 2027.</li>
+    </ol>
+    <h3 style="margin:1.2rem 0 .4rem">Le nostre 12 rivendicazioni, in quattro battaglie</h3>
+    <div class="en-grid">
+      <div class="en-card"><h3>Pagare tutto il lavoro</h3><p>Pagamento mensile con interessi di mora automatici · 80 € netti per ogni ora realmente lavorata · chi tiene lo stesso corso ogni anno ottiene prima un contratto, poi un posto.</p></div>
+      <div class="en-card"><h3>Lavori stabili e riconosciuti</h3><p>Posti permanenti e finanziamenti stabili al posto dei bandi su progetto · basta con i falsi contratti a tempo indeterminato · riconoscere il dottorato nelle griglie salariali.</p></div>
+      <div class="en-card"><h3>Proteggere tutti</h3><p>Un organismo indipendente dal datore di lavoro contro gli abusi e le violenze sessiste e sessuali · applicare la legge sulla disabilità, anche per docenti e ricercatori.</p></div>
+      <div class="en-card"><h3>Un servizio pubblico finanziato, aperto e trasparente</h3><p>Una commissione d'inchiesta · pubblicare la quota di didattica svolta da precari e la spesa per consulenze · niente soldi pubblici senza condizioni · con gli studenti delle superiori: abolire Parcoursup, la piattaforma di ammissione selettiva.</p></div>
+    </div>
+    <p style="margin-top:1rem">Le nostre rivendicazioni riguardano anche il personale amministrativo, tecnico, sociale e delle biblioteche, spesso con contratti a termine su esigenze permanenti.</p>
+    <p><a href="index.html#revendications">Dettagli, cifre e fonti (in francese) →</a></p>
+  </div>
+</section>
+
+<section class="en-sec" id="news">
+  <div class="wrap">
+    <h2>Attualità</h2>
+    <div class="en-news"><p><strong>8 dicembre 2026: il Senato francese vota.</strong> Durante il dibattito sul bilancio 2027, il Senato ha approvato due emendamenti, presentati da senatori di diversi gruppi, perché i vacataires ricevano almeno il salario minimo per tutto il lavoro effettivamente svolto. Il governo era contrario. È un'ammissione: oggi persone con un dottorato sono pagate sotto il salario minimo. Niente è ancora garantito: il bilancio passa ora a una commissione mista delle due camere, e il governo può ancora cancellare questi fondi.</p></div>
+    <p>Il nostro documento per il bilancio 2027: raddoppiare la tariffa oraria, garantire il pagamento mensile, pagare le sorveglianze imposte e trasformare in posti le ore che coprono esigenze permanenti. <a href="budget-2027.html">Leggi il documento (in francese) →</a></p>
+    <p><strong>«Non fate il dottorato in Francia»</strong>: la nostra campagna in 16 cartoline, finché le condizioni non cambieranno. <a href="ne-faites-pas-de-these.html">Vedi la campagna (in francese) →</a></p>
+    <p>La nostra presidente Carina Bury su precarietà e libertà accademica, confrontando la riforma tedesca dopo #IchBinHanna con il caso francese: <a href="https://verfassungsblog.de/making-precarity-orderly/" target="_blank" rel="noopener">«Making Precarity Orderly», Verfassungsblog (in inglese) →</a></p>
+    <p>Nei media: Le Monde, franceinfo, TheMetaNews e altri. <a href="medias.html">Rassegna stampa (in francese) →</a></p>
+  </div>
+</section>
+
+<section class="en-sec" id="about">
+  <div class="wrap">
+    <h2>Chi siamo</h2>
+    <p>#JeSuisLéa è stato cofondato da Carina Bury, dottoressa di ricerca in diritto internazionale, franco-tedesca e vacataire, che ne è la portavoce pubblica, e da Anaïs Vallet, dottoressa di ricerca in neuroscienze. Siamo un collettivo di dottorandi, dottori di ricerca e personale precario dell'università francese. Ci sostengono docenti di ruolo e società scientifiche.</p>
+    <p>Come in Germania con #IchBinHanna, tutto è partito da una convinzione: una testimonianza personale, raccontata a viso aperto, può trasformare la precarietà accademica in un dibattito nazionale.</p>
+    <p>Non ci limitiamo a testimoniare. Dietro i racconti ci sono richieste precise, quantificate e giuridicamente fondate, che portiamo al Parlamento, al governo e ai candidati alle presidenziali del 2027. Agiamo anche in sede giudiziaria: accesso ai documenti, stipendi non pagati, diritto dell'Unione europea, Nazioni Unite.</p>
+    <p>Lavoriamo con i sindacati e i collettivi esistenti, senza sostituirli. Siamo trasversali ai partiti: le nostre rivendicazioni riguardano chiunque tenga all'università pubblica.</p>
+  </div>
+</section>
+
+<section class="en-sec" id="faq">
+  <div class="wrap">
+    <h2>Domande</h2>
+    <h3 style="margin:1rem 0 .3rem">Perché «Léa», un nome femminile?</h3>
+    <p>Anzitutto per filiazione. Nel 2018 il ministero tedesco della Ricerca presentò in un video una dottoranda immaginaria di nome Hanna per lodare i contratti brevi. Nel 2021 migliaia di ricercatori precari risposero: #IchBinHanna, «sono Hanna». Léa è la nostra Hanna.</p>
+    <p>Poi perché Léa è stato uno dei nomi più dati alle bambine nate in Francia tra la fine degli anni Novanta e l'inizio dei Duemila: la generazione che oggi discute la tesi, colleziona postdoc o insegna a ore. Un nome comune per una situazione diventata comune.</p>
+    <p>Infine perché la precarietà non è neutra. Le donne restano una minoranza tra i professori ordinari, e molte testimonianze parlano di gravidanze, cura dei figli e carriere interrotte dalla maternità. Ma Léa non è una donna in particolare: chiunque può essere Léa, e molti uomini hanno testimoniato.</p>
+    <h3 style="margin:1rem 0 .3rem">Come vengono pubblicate le testimonianze?</h3>
+    <p>Ogni testimonianza viene letta prima della pubblicazione e pubblicata solo con il consenso di chi l'ha scritta, anonimizzata e a volte abbreviata per proteggerla. Si può chiederne la rimozione in qualsiasi momento.</p>
+  </div>
+</section>
+
+<section class="en-sec" id="contact">
+  <div class="wrap">
+    <h2>Partecipa</h2>
+    <p>Testimonia, condividi, scrivi ai tuoi rappresentanti o contattaci. Stampa, ricercatori all'estero e organizzazioni che vogliono sostenerci: rispondiamo in francese, inglese e tedesco.</p>
+    <p><a href="index.html#ajouter" class="en-btn d1">Testimonia</a> <a href="mailto:contact@jesuislea.fr" class="en-btn d2">contact@jesuislea.fr</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-col"><div class="foot-lbl">Il movimento</div><p>«Je suis Léa» si batte per il riconoscimento dei dottori di ricerca e del personale precario dell'università francese, sulla scia del movimento tedesco #IchBinHanna.</p></div>
+      <div class="foot-col"><div class="foot-lbl">Contatti e stampa</div><p><a href="mailto:contact@jesuislea.fr">contact@jesuislea.fr</a></p></div>
+      <div class="foot-col"><div class="foot-lbl">I tuoi dati</div><p>Nessun account, nessun tracciamento, nessuna rivendita. Testimonianze lette e anonimizzate prima della pubblicazione; rimozione su richiesta.</p></div>
+      <div class="foot-col"><div class="foot-lbl">Altre lingue</div><p><a href="index.html" lang="fr">Français</a> · <a href="en.html" lang="en">English</a> · <a href="de.html" lang="de">Deutsch</a> · <a href="es.html" lang="es">Español</a> · <a href="pt.html" lang="pt">Português</a></p></div>
+    </div>
+    <div class="foot-bas"><em>Movimento indipendente dei dottori di ricerca e del personale precario dell'università francese, sulla scia di #IchBinHanna.</em></div>
+  </div>
+</footer>
+</body>
+</html>
