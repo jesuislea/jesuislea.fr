@@ -463,7 +463,42 @@
   .horizon .bientot p{font-size:.95rem}
   @media(max-width:600px){.topnav a[hreflang]{padding:.2rem .35rem!important;margin-right:.2rem!important;font-size:.72rem!important}}
 </style>
-</head>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,500&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<style id="theme-eclectique">
+:root{--nuit:#fbf6ec;--surface:#ffffff;--surface-2:#f3ead9;--clair:#1d1b2e;--doux:#55526b;--aqua:#0b7f70;--trait:rgba(29,27,46,.16);
+ --sans:"Space Grotesk","Helvetica Neue",Arial,sans-serif;--jaune:#ffd23f;--lilas:#d9c8ff;--menthe:#c6f1e7;--rosep:#ffd9ea}
+body{font-family:var(--sans);font-size:17px}
+h1,h2{font-family:"Fraunces",Georgia,serif!important;font-weight:900!important;letter-spacing:-.02em}
+h2{font-size:clamp(2rem,4.5vw,3rem)!important}
+h2 em,h1 em{font-style:italic;font-weight:500}
+.temoin p,.manifeste p{font-family:"Fraunces",Georgia,serif;font-size:1.05rem}
+.topnav{background:var(--nuit)!important;border-bottom:2px solid var(--clair)}
+.baro-bandeau{background:var(--jaune)!important;border-bottom:2px solid var(--clair)}
+.baro-bandeau,.baro-bandeau *{color:var(--clair)!important}
+.baro-bandeau .baro-tag{background:var(--clair)!important;color:var(--jaune)!important;transform:rotate(-3deg);display:inline-block}
+.baro-bandeau .b1{background:var(--clair)!important;color:#fff!important}
+.baro-bandeau .b2{border:2px solid var(--clair)!important}
+section.compteur{background:var(--lilas)!important}
+section.agenda{background:var(--nuit)}
+section.mission{background:var(--menthe)!important}
+section.revendications{background:var(--nuit)}
+section.horizon{background:#1d1b2e!important}
+section.horizon,section.horizon *{color:#fbf6ec!important}
+section.horizon + section, section.horizon ~ .questions{color:inherit}
+.temoin p,.temoin .je{color:var(--clair)!important}.temoin .fort{color:#c2185b!important}
+section.horizon a, section.horizon strong{color:var(--jaune)!important}
+section.mur{background:var(--rosep)!important}
+section.qui{background:var(--nuit)}
+section.faq{background:var(--jaune)!important}
+section.soutenir{background:var(--menthe)!important}
+section.cartes,section.imprimer{background:var(--lilas)!important}
+section.newsletter{background:#1d1b2e!important}section.newsletter *{color:#fbf6ec}
+.temoin,.ag,.bloc,.position-doc,.imp,.mission li,.faq details,.qui-box{background:#fff!important;border:2px solid var(--clair)!important;border-radius:14px!important;box-shadow:5px 5px 0 var(--clair)}
+.temoin:nth-child(3n){transform:rotate(-.6deg)}.temoin:nth-child(3n+1){transform:rotate(.5deg)}
+.ag-date{background:var(--jaune)!important;border:2px solid var(--clair)}.ag-date b{color:var(--clair)!important}
+a.b1,a.btn,.topnav-cta{box-shadow:3px 3px 0 var(--clair)}
+[style*="color:#cfd4e6"]{color:var(--doux)!important}[style*="color:#e9ebf7"]{color:var(--clair)!important}
+</style></head>
 <body>
 
 <nav class="topnav" aria-label="Navigation principale">
