@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prise de température : l'enquête · Je suis Léa</title>
+<meta name="description" content="Harcèlement moral, sexisme, violences sexuelles dans l’enseignement supérieur et la recherche : ce que l’on sait déjà, ce qui manque, et ce que notre enquête cherche à mesurer.">
+<style>
+:root{--ink:#1d2140;--muted:#555b7d;--accent:#982e62;--aqua:#13877a;--nuit:#222a4d;--trait:#d9dbe8;--fond:#f4f5fa;--encadre:#f7f1f5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--ink);font-family:"Liberation Sans",Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6}
+.page{max-width:780px;margin:1.5rem auto 3rem;background:#fff;padding:2.6rem 2.8rem;border-radius:6px;box-shadow:0 1px 6px rgba(0,0,0,.08)}
+.actions{max-width:780px;margin:1rem auto 0;display:flex;gap:.8rem;flex-wrap:wrap;padding:0 1rem}
+.actions a,.actions button{font:inherit;font-size:.9rem;padding:.5rem 1rem;border-radius:20px;border:1px solid var(--accent);background:#fff;color:var(--accent);text-decoration:none;cursor:pointer}
+.actions button{background:var(--accent);color:#fff}
+.marque{font-weight:800;letter-spacing:.14em;font-size:.8rem;color:var(--accent)}
+h1{font-size:2rem;line-height:1.15;margin:.4rem 0 .6rem;color:var(--nuit)}
+.sous-titre{font-size:1.05rem;color:var(--muted);margin:0 0 1rem}
+.meta{font-size:.8rem;color:var(--muted);margin-bottom:1.5rem}
+nav.sommaire{background:var(--fond);border-radius:6px;padding:1rem 1.3rem;margin:1.5rem 0}
+nav.sommaire ol{margin:.3rem 0 0;padding-left:1.3rem}
+nav.sommaire a{color:var(--ink)}
+h2{font-size:1.4rem;line-height:1.25;color:var(--nuit);margin:2.6rem 0 1rem;padding-top:1rem;border-top:2px solid var(--accent)}
+h2 .num{color:var(--accent);margin-right:.4rem}
+h3{font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:1.8rem 0 .7rem}
+p{margin:0 0 .9rem}
+ul,ol{margin:0 0 1rem;padding-left:1.3rem}
+li{margin-bottom:.45rem}
+blockquote{margin:1rem 0;padding:.6rem 1rem;border-left:3px solid var(--accent);background:var(--encadre);font-style:italic}
+blockquote cite{display:block;font-style:normal;font-size:.85rem;color:var(--muted);margin-top:.3rem}
+.encadre{background:var(--fond);border-radius:6px;padding:1rem 1.3rem;margin:1.2rem 0}
+.encadre h3{margin-top:0}
+.fort{font-weight:700;color:var(--accent);font-size:1.1rem;text-align:center;margin:1.6rem 0}
+.priorites{list-style:none;padding:0;counter-reset:p}
+.priorites li{counter-increment:p;padding-left:2.4rem;position:relative;margin-bottom:.8rem}
+.priorites li::before{content:counter(p);position:absolute;left:0;top:0;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.objection{margin:1rem 0}
+.objection .q{font-weight:700}
+.demandes{counter-reset:d;list-style:none;padding:0}
+.demandes li{counter-increment:d;padding:.7rem 1rem .7rem 3rem;position:relative;background:var(--fond);border-radius:6px;margin-bottom:.6rem}
+.demandes li::before{content:counter(d);position:absolute;left:1rem;top:.65rem;font-weight:800;color:var(--accent);font-size:1.2rem}
+.lettre{border:1px solid var(--trait);border-radius:6px;padding:1rem 1.3rem;margin:1rem 0;font-size:.95rem}
+.lettre .obj{font-weight:700}
+.sources{font-size:.85rem;color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted)}
+.pied{margin-top:2rem;font-size:.85rem;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;border-top:1px solid var(--trait);padding-top:1rem}
+a{color:var(--aqua)}
+@media (max-width:600px){.page{margin:1rem;padding:1.5rem 1.2rem}h1{font-size:1.5rem}h2{font-size:1.2rem}}
+@media print{body{background:#fff;font-size:10.5pt}.page{box-shadow:none;margin:0;max-width:none;padding:0}.actions{display:none}h2{break-after:avoid}blockquote,.encadre,.lettre,.objection{break-inside:avoid}@page{size:A4;margin:16mm 18mm}}
+.cta{display:flex;gap:1.4rem;align-items:center;flex-wrap:wrap;background:var(--nuit);color:#fff;border-radius:8px;padding:1.3rem 1.5rem;margin:1.6rem 0}.cta>div{flex:1 1 280px}.cta p{margin:0 0 .6rem}.cta a.bouton{display:inline-block;background:#ec4899;color:#fff;font-weight:700;text-decoration:none;padding:.6rem 1.2rem;border-radius:999px}.cta img{width:120px;height:120px;background:#fff;border-radius:6px;padding:6px}
+table.sources-t{width:100%;border-collapse:collapse;font-size:.9rem;margin:1rem 0}table.sources-t th,table.sources-t td{border-bottom:1px solid var(--trait);padding:.45rem .4rem;text-align:left;vertical-align:top}table.sources-t th{color:var(--muted);font-weight:600}
+</style>
+</head>
+<body>
+<div class="actions"><a href="https://jesuislea.fr/">← jesuislea.fr</a><a href="https://framaforms.org/prise-de-temperature-enquete-je-suis-lea-1797952074" target="_blank" rel="noopener">Répondre à l'enquête</a></div>
+<main class="page">
+<div class="marque">#JESUISLÉA · ENQUÊTE</div>
+<h1>Prise de température</h1>
+<p class="sous-titre">De la remarque déplacée aux violences sexuelles : ce qui se passe vraiment dans nos labos, nos équipes et nos services.</p>
+<p class="meta">Carina Bury, docteure en droit international public, et Marie Janot-Caminade, docteure en sociologie, pour le collectif #JeSuisLéa · décembre 2026</p>
+
+<div class="cta"><img src="i-qr-enquete.png" alt="QR code vers le questionnaire"><div><p><strong>Vécu ou observé, ça compte.</strong> Questionnaire confidentiel, aucun nom demandé, toutes les questions facultatives, de 15 à 40 minutes.</p><a class="bouton" href="https://framaforms.org/prise-de-temperature-enquete-je-suis-lea-1797952074" target="_blank" rel="noopener">Répondre à l'enquête</a></div></div>
+
+<h2>Ce que l'on sait déjà</h2>
+<p>Nous ne partons pas de rien. Plusieurs enquêtes ont montré que les violences sont fréquentes dans l'enseignement supérieur, qu'elles dépassent largement les violences sexuelles, qu'elles sont rarement signalées et que les suites données sont faibles.</p>
+<table class="sources-t">
+<tr><th>Enquête</th><th>Qui</th><th>Ce qu'elle montre</th></tr>
+<tr><td><a href="https://acadiscri.hypotheses.org/">ACADISCRI</a> (Défenseur des droits, <a href="https://www.defenseurdesdroits.fr/sites/default/files/2024-04/ddd_eclairages_denoncer-les-discriminations-vecues-a-l-universite_20240423.pdf">2024</a>)</td><td>Étudiant·es et personnels de plusieurs universités</td><td>Seuls 37,3 % des personnels victimes d'agressions sexuelles ou de viol l'ont signalé ; 52,2 % de ces signalements sont restés sans suite ; près d'un membre du personnel sur trois a subi des conséquences négatives après avoir parlé.</td></tr>
+<tr><td><a href="https://edsesam.univ-lille.fr/fileadmin/user_upload/edsesam/Documents/Pressions__silence_et_resistances_-_rapport_integral.pdf">Pressions, silence et résistances</a> (2024)</td><td>1 934 doctorant·es</td><td>36,1 % ont subi du harcèlement moral ou des violences psychologiques au laboratoire, 53 % en ont été témoins.</td></tr>
+<tr><td><a href="https://www.anef.org/wp-content/uploads/2018/12/document_travail_2018_245_violences.de_.genre_universites.fr_.pdf">Virage universités</a> (INED, 2018)</td><td>6 648 étudiant·es</td><td>Environ un tiers des étudiantes ont subi des violences sexuelles sur douze mois dans trois des quatre universités étudiées.</td></tr>
+<tr><td><a href="https://1752group.com/research/power-in-the-academy/">Power in the Academy</a> (1752 Group, Royaume-Uni, 2018)</td><td>1 839 étudiant·es</td><td>Quatre sur dix ont vécu un comportement sexualisé de la part d'un membre du personnel ; 9,6 % seulement l'ont signalé.</td></tr>
+</table>
+<p>Le ministère, lui, ne publie aucun chiffre national des signalements reçus par les établissements, des enquêtes menées ni des sanctions prononcées (<a href="https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2026-11/Bilan%20Plan%20VSS%20dans%20l%27ESR%202021%20-%202025.pdf">bilan du plan national 2021-2025</a>, novembre 2026).</p>
+
+<h2>Ce qui manque</h2>
+<ul>
+<li><strong>Les précaires.</strong> Les enquêtes portent surtout sur les étudiant·es. La situation des post-doctorant·es, ATER, contractuel·les, vacataires et personnels BIATSS, dont l'emploi dépend souvent de la personne mise en cause, reste presque inconnue.</li>
+<li><strong>Ce que deviennent les signalements.</strong> En dehors d'ACADISCRI, aucune source ne dit ce qu'il advient d'un signalement : enquête, procédure disciplinaire, sanction, protection de la victime.</li>
+<li><strong>Le continuum.</strong> Harcèlement moral, sexisme ordinaire et violences sexuelles sont mesurés séparément, alors qu'ils relèvent souvent d'un même rapport de pouvoir.</li>
+<li><strong>Les violences qui ne ressemblent pas à des violences.</strong> Les violences entre pairs, celles commises par des femmes, celles qui passent par une bienveillance affichée, ou les relations « consenties » nouées dans une dépendance hiérarchique échappent aux questionnaires.</li>
+<li><strong>La comparaison entre établissements.</strong> Aucune donnée publique ne permet de comparer les universités, les composantes ou les laboratoires.</li>
+</ul>
+
+<h2>Ce que fait notre enquête</h2>
+<p>« Prise de température » s'adresse à toutes celles et ceux qui travaillent ou ont travaillé dans l'enseignement supérieur et la recherche en France, titulaires comme précaires. Elle couvre l'ensemble du continuum, du climat de travail aux violences sexuelles, distingue ce qui a été vécu de ce qui a été observé, et suit le parcours d'une situation jusqu'à ses suites : à qui l'on en parle, comment on est reçu, ce que fait l'établissement.</p>
+<p>Plusieurs questions reprennent les formulations d'ACADISCRI, pour que les résultats soient comparables. D'autres s'inspirent des travaux d'Anna Bull et du 1752 Group sur les procédures de signalement.</p>
+<p>Les premiers résultats seront rendus publics pour l'examen au Sénat, à partir du 18 janvier 2027, de la loi sur les violences sexistes et sexuelles dans l'enseignement supérieur. Ils feront ensuite l'objet d'une publication scientifique. Les réponses ne sont publiées que sous forme anonymisée et agrégée.</p>
+
+<div class="cta"><img src="i-qr-enquete.png" alt="QR code vers le questionnaire"><div><p><strong>Vous travaillez ou avez travaillé dans l'ESR ?</strong> Répondez, puis faites circuler : collègues, labo, équipe, service.</p><a class="bouton" href="https://framaforms.org/prise-de-temperature-enquete-je-suis-lea-1797952074" target="_blank" rel="noopener">Répondre à l'enquête</a></div></div>
+
+<p class="note">Besoin d'aide : France Victimes, 116 006 · Violences Femmes Info, 3919 · CLASCHES (clasches.fr) · le 3114 en cas de souffrance psychique.</p>
+<div class="pied"><span>Je suis Léa · jesuislea.fr · #JeSuisLea</span><span>contact@jesuislea.fr</span></div>
+</main>
+</body>
+</html>
